@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Pet Grooming",
+    "description": "Professional grooming to keep your pet clean, styled, and feeling their best.",
+    "details": "Our expert groomers provide a full-service experience including bathing with premium shampoos, breed-specific haircuts, nail trimming, ear cleaning, and teeth brushing. We use only pet-safe, hypoallergenic products. Each session ends with a gentle blow-dry and a spritz of pet-friendly cologne.",
+    "price": 45,
+    "duration": "1-2 hours",
+    "rating": 4.8,
+    "reviewCount": 234
+  },
+  {
+    "id": "2",
+    "name": "Pet Walking",
+    "description": "Daily walks to keep your pet active, healthy, and happy.",
+    "details": "Our experienced walkers take your pet on stimulating walks tailored to their energy level and breed. Routes include parks and pet-friendly trails. We provide GPS tracking so you can follow along in real-time. Walks include water breaks and basic obedience reinforcement.",
+    "price": 20,
+    "duration": "30-60 mins",
+    "rating": 4.9,
+    "reviewCount": 412
+  },
+  {
+    "id": "3",
+    "name": "Pet Cleaning",
+    "description": "Thorough cleaning services to maintain your pet's hygiene between grooming sessions.",
+    "details": "Our cleaning service covers paw washing, coat brushing, ear cleaning, eye cleaning, and dental hygiene checks. Ideal for quick freshening up after outdoor adventures. We use gentle, vet-approved cleaning solutions suitable for sensitive skin.",
+    "price": 30,
+    "duration": "30-45 mins",
+    "rating": 4.7,
+    "reviewCount": 178
+  },
+  {
+    "id": "4",
+    "name": "Pet Boarding",
+    "description": "Safe and comfortable overnight stays for your pet while you are away.",
+    "details": "Our boarding facility offers spacious, climate-controlled rooms with cozy bedding and 24/7 supervision. Pets enjoy daily exercise, socialization with compatible companions, and meals on their regular schedule. We provide webcam access so you can check in anytime. Emergency veterinary care is available on-site.",
+    "price": 55,
+    "duration": "Per night",
+    "rating": 4.6,
+    "reviewCount": 156
+  }
+]
